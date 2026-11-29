@@ -20,6 +20,11 @@
     "project_count":1137
   },
   {
+    "iso":"NYISO",
+    "total_mw":37245.3,
+    "project_count":232
+  },
+  {
     "iso":"SPP",
     "total_mw":53485.883,
     "project_count":210
