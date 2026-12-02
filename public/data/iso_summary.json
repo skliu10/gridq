@@ -1,13 +1,13 @@
 [
   {
     "iso":"CAISO",
-    "total_mw":73747.7334,
-    "project_count":260
+    "total_mw":73699.7334,
+    "project_count":258
   },
   {
     "iso":"ERCOT",
-    "total_mw":308497.95,
-    "project_count":1160
+    "total_mw":311871.22,
+    "project_count":1173
   },
   {
     "iso":"ISONE",
@@ -16,8 +16,13 @@
   },
   {
     "iso":"MISO",
-    "total_mw":250414.37,
-    "project_count":1137
+    "total_mw":248159.37,
+    "project_count":1138
+  },
+  {
+    "iso":"NYISO",
+    "total_mw":37245.3,
+    "project_count":232
   },
   {
     "iso":"SPP",
