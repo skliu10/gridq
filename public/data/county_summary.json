@@ -2,8 +2,8 @@
   {
     "state":"",
     "county":"",
-    "total_mw":91376.64,
-    "project_count":325,
+    "total_mw":93839.74,
+    "project_count":332,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -13,7 +13,7 @@
     "state":"",
     "county":"Adams",
     "total_mw":0.0,
-    "project_count":2,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -73,7 +73,7 @@
     "state":"",
     "county":"Calhoun",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -83,7 +83,7 @@
     "state":"",
     "county":"Cape Girardeau",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -181,6 +181,16 @@
   },
   {
     "state":"",
+    "county":"Dakota",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Dane",
     "total_mw":0.0,
     "project_count":1,
@@ -193,7 +203,7 @@
     "state":"",
     "county":"Daviess",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -221,6 +231,26 @@
   },
   {
     "state":"",
+    "county":"Dubois",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Dubuque",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"East Feliciana",
     "total_mw":0.0,
     "project_count":2,
@@ -233,7 +263,7 @@
     "state":"",
     "county":"Edgar",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -301,6 +331,16 @@
   },
   {
     "state":"",
+    "county":"Graves",
+    "total_mw":0.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Greene",
     "total_mw":0.0,
     "project_count":1,
@@ -343,7 +383,7 @@
     "state":"",
     "county":"Huron",
     "total_mw":350.0,
-    "project_count":3,
+    "project_count":5,
     "solar":0.0,
     "storage":0.0,
     "wind":350.0,
@@ -358,6 +398,26 @@
     "storage":0.0,
     "wind":0.0,
     "gas":755.0
+  },
+  {
+    "state":"",
+    "county":"Ingham",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Iroquois",
+    "total_mw":0.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
   },
   {
     "state":"",
@@ -383,7 +443,7 @@
     "state":"",
     "county":"Jackson",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -392,6 +452,16 @@
   {
     "state":"",
     "county":"Jasper",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Jefferson Davis",
     "total_mw":0.0,
     "project_count":1,
     "solar":0.0,
@@ -411,7 +481,17 @@
   },
   {
     "state":"",
-    "county":"Kalkaska",
+    "county":"Kalamazoo",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Kenosha",
     "total_mw":0.0,
     "project_count":1,
     "solar":0.0,
@@ -427,6 +507,16 @@
     "solar":0.0,
     "storage":0.0,
     "wind":300.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Kosciusko",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
     "gas":0.0
   },
   {
@@ -561,6 +651,16 @@
   },
   {
     "state":"",
+    "county":"Macomb",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Macon",
     "total_mw":300.0,
     "project_count":4,
@@ -603,7 +703,7 @@
     "state":"",
     "county":"Mason",
     "total_mw":0.0,
-    "project_count":3,
+    "project_count":5,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -643,7 +743,7 @@
     "state":"",
     "county":"Midland",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -721,6 +821,16 @@
   },
   {
     "state":"",
+    "county":"Murray",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Muskegon",
     "total_mw":0.0,
     "project_count":3,
@@ -743,17 +853,7 @@
     "state":"",
     "county":"Oceana",
     "total_mw":0.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"",
-    "county":"Ogemaw",
-    "total_mw":0.0,
-    "project_count":1,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -772,6 +872,16 @@
   {
     "state":"",
     "county":"Osage",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Osceola",
     "total_mw":0.0,
     "project_count":1,
     "solar":0.0,
@@ -801,9 +911,29 @@
   },
   {
     "state":"",
+    "county":"Ouachita",
+    "total_mw":0.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Peoria",
     "total_mw":240.0,
     "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Perry",
+    "total_mw":0.0,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -933,7 +1063,7 @@
     "state":"",
     "county":"Saginaw",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -963,7 +1093,7 @@
     "state":"",
     "county":"Sangamon",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -976,6 +1106,26 @@
     "project_count":2,
     "solar":0.0,
     "storage":250.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Sargent",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Sawyer",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -1002,6 +1152,16 @@
   {
     "state":"",
     "county":"St. Clair",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Stark",
     "total_mw":0.0,
     "project_count":1,
     "solar":0.0,
@@ -1061,16 +1221,6 @@
   },
   {
     "state":"",
-    "county":"Tuscola",
-    "total_mw":0.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"",
     "county":"Union",
     "total_mw":100.0,
     "project_count":1,
@@ -1083,7 +1233,7 @@
     "state":"",
     "county":"Van Buren",
     "total_mw":0.0,
-    "project_count":2,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1121,9 +1271,19 @@
   },
   {
     "state":"",
-    "county":"Walworth",
+    "county":"Wabasha",
     "total_mw":0.0,
     "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Walworth",
+    "total_mw":0.0,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1134,6 +1294,16 @@
     "county":"Washington",
     "total_mw":185.0,
     "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Washtenaw",
+    "total_mw":0.0,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1153,7 +1323,7 @@
     "state":"",
     "county":"Wayne",
     "total_mw":300.0,
-    "project_count":2,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1810,46 +1980,6 @@
     "gas":0.0
   },
   {
-    "state":"CT",
-    "county":"Hartford",
-    "total_mw":281.128,
-    "project_count":4,
-    "solar":281.128,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"CT",
-    "county":"Litchfield",
-    "total_mw":141.6,
-    "project_count":1,
-    "solar":0.0,
-    "storage":141.6,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"CT",
-    "county":"New Haven",
-    "total_mw":205.32,
-    "project_count":2,
-    "solar":0.0,
-    "storage":205.32,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"CT",
-    "county":"Windham",
-    "total_mw":50.159,
-    "project_count":1,
-    "solar":50.159,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
     "state":"IA",
     "county":"Adair",
     "total_mw":526.0,
@@ -1938,16 +2068,6 @@
     "storage":0.0,
     "wind":200.0,
     "gas":0.0
-  },
-  {
-    "state":"IA",
-    "county":"Dubuque",
-    "total_mw":160.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":160.0
   },
   {
     "state":"IA",
@@ -2302,10 +2422,10 @@
   {
     "state":"IL",
     "county":"Edgar",
-    "total_mw":775.0,
-    "project_count":4,
+    "total_mw":575.0,
+    "project_count":3,
     "solar":200.0,
-    "storage":400.0,
+    "storage":200.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -2322,9 +2442,9 @@
   {
     "state":"IL",
     "county":"Fayette",
-    "total_mw":719.8,
-    "project_count":6,
-    "solar":453.0,
+    "total_mw":629.8,
+    "project_count":5,
+    "solar":363.0,
     "storage":200.0,
     "wind":66.8,
     "gas":0.0
@@ -2392,9 +2512,9 @@
   {
     "state":"IL",
     "county":"Iroquois",
-    "total_mw":1377.77,
-    "project_count":7,
-    "solar":588.9,
+    "total_mw":979.77,
+    "project_count":5,
+    "solar":190.9,
     "storage":0.0,
     "wind":788.87,
     "gas":0.0
@@ -2532,9 +2652,9 @@
   {
     "state":"IL",
     "county":"Perry",
-    "total_mw":1450.0,
-    "project_count":7,
-    "solar":807.0,
+    "total_mw":950.0,
+    "project_count":6,
+    "solar":307.0,
     "storage":643.0,
     "wind":0.0,
     "gas":0.0
@@ -2612,8 +2732,8 @@
   {
     "state":"IL",
     "county":"Sangamon",
-    "total_mw":769.9,
-    "project_count":5,
+    "total_mw":669.9,
+    "project_count":4,
     "solar":370.0,
     "storage":299.9,
     "wind":0.0,
@@ -2652,8 +2772,8 @@
   {
     "state":"IL",
     "county":"Stark",
-    "total_mw":500.0,
-    "project_count":2,
+    "total_mw":300.0,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -2732,10 +2852,10 @@
   {
     "state":"IN",
     "county":"Dubois",
-    "total_mw":250.0,
-    "project_count":2,
+    "total_mw":50.0,
+    "project_count":1,
     "solar":0.0,
-    "storage":200.0,
+    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -2816,16 +2936,6 @@
     "project_count":4,
     "solar":300.0,
     "storage":150.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"IN",
-    "county":"Kosciusko",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":200.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -3241,16 +3351,6 @@
   },
   {
     "state":"KY",
-    "county":"Graves",
-    "total_mw":200.0,
-    "project_count":2,
-    "solar":200.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"KY",
     "county":"Webster",
     "total_mw":75.0,
     "project_count":1,
@@ -3331,16 +3431,6 @@
   },
   {
     "state":"LA",
-    "county":"Jefferson Davis",
-    "total_mw":150.0,
-    "project_count":1,
-    "solar":150.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"LA",
     "county":"Lafayette",
     "total_mw":700.0,
     "project_count":2,
@@ -3371,16 +3461,6 @@
   },
   {
     "state":"LA",
-    "county":"Ouachita",
-    "total_mw":1000.0,
-    "project_count":2,
-    "solar":1000.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"LA",
     "county":"Rapides",
     "total_mw":550.0,
     "project_count":2,
@@ -3395,16 +3475,6 @@
     "total_mw":180.0,
     "project_count":1,
     "solar":180.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"LA",
-    "county":"Sangamon",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":0.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -3470,170 +3540,10 @@
     "gas":0.0
   },
   {
-    "state":"MA",
-    "county":"Barnstable",
-    "total_mw":500.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":500.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MA",
-    "county":"Berkshire",
-    "total_mw":426.0,
-    "project_count":2,
-    "solar":0.0,
-    "storage":426.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MA",
-    "county":"Bristol",
-    "total_mw":1368.0,
-    "project_count":2,
-    "solar":0.0,
-    "storage":168.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MA",
-    "county":"Franklin",
-    "total_mw":6.7,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MA",
-    "county":"Hampden",
-    "total_mw":295.0,
-    "project_count":2,
-    "solar":0.0,
-    "storage":295.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MA",
-    "county":"Middlesex",
-    "total_mw":724.248,
-    "project_count":3,
-    "solar":0.0,
-    "storage":712.248,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MA",
-    "county":"Plymouth",
-    "total_mw":20.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MA",
-    "county":"Suffolk",
-    "total_mw":550.0,
-    "project_count":2,
-    "solar":0.0,
-    "storage":550.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MA",
-    "county":"Worcester",
-    "total_mw":203.95,
-    "project_count":1,
-    "solar":0.0,
-    "storage":203.95,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"ME",
-    "county":"Androscoggin",
-    "total_mw":39.8,
-    "project_count":2,
-    "solar":39.8,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"ME",
-    "county":"Cumberland",
-    "total_mw":17.1,
-    "project_count":1,
-    "solar":17.1,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"ME",
-    "county":"Hancock",
-    "total_mw":100.0,
-    "project_count":1,
-    "solar":100.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"ME",
-    "county":"Knox",
-    "total_mw":108.0,
-    "project_count":3,
-    "solar":108.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"ME",
-    "county":"Oxford",
-    "total_mw":18.3,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":18.3,
-    "gas":0.0
-  },
-  {
-    "state":"ME",
-    "county":"Somerset",
-    "total_mw":158.14,
-    "project_count":2,
-    "solar":158.14,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"ME",
-    "county":"York",
-    "total_mw":36.425,
-    "project_count":2,
-    "solar":36.425,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
     "state":"MI",
     "county":"",
-    "total_mw":625.0,
-    "project_count":4,
+    "total_mw":525.0,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -3702,9 +3612,9 @@
   {
     "state":"MI",
     "county":"Calhoun",
-    "total_mw":999.0,
-    "project_count":5,
-    "solar":699.0,
+    "total_mw":859.0,
+    "project_count":4,
+    "solar":559.0,
     "storage":300.0,
     "wind":0.0,
     "gas":0.0
@@ -3792,20 +3702,20 @@
   {
     "state":"MI",
     "county":"Huron",
-    "total_mw":2963.0,
-    "project_count":13,
+    "total_mw":2213.0,
+    "project_count":11,
     "solar":200.0,
-    "storage":1800.0,
+    "storage":1050.0,
     "wind":963.0,
     "gas":0.0
   },
   {
     "state":"MI",
     "county":"Ingham",
-    "total_mw":325.0,
-    "project_count":2,
+    "total_mw":225.0,
+    "project_count":1,
     "solar":225.0,
-    "storage":100.0,
+    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -3832,19 +3742,19 @@
   {
     "state":"MI",
     "county":"Jackson",
-    "total_mw":250.0,
-    "project_count":2,
+    "total_mw":100.0,
+    "project_count":1,
     "solar":0.0,
-    "storage":250.0,
+    "storage":100.0,
     "wind":0.0,
     "gas":0.0
   },
   {
     "state":"MI",
     "county":"Kalamazoo",
-    "total_mw":420.0,
-    "project_count":2,
-    "solar":220.0,
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":0.0,
     "storage":200.0,
     "wind":0.0,
     "gas":0.0
@@ -3891,16 +3801,6 @@
   },
   {
     "state":"MI",
-    "county":"Macomb",
-    "total_mw":100.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":100.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MI",
     "county":"Marquette",
     "total_mw":66.7,
     "project_count":2,
@@ -3912,19 +3812,19 @@
   {
     "state":"MI",
     "county":"Mason",
-    "total_mw":723.0,
-    "project_count":3,
-    "solar":223.0,
-    "storage":500.0,
+    "total_mw":400.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":400.0,
     "wind":0.0,
     "gas":0.0
   },
   {
     "state":"MI",
     "county":"Midland",
-    "total_mw":354.0,
-    "project_count":3,
-    "solar":304.0,
+    "total_mw":179.0,
+    "project_count":2,
+    "solar":129.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -3971,30 +3871,10 @@
   },
   {
     "state":"MI",
-    "county":"Oceana",
-    "total_mw":240.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":240.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MI",
     "county":"Ogemaw",
     "total_mw":290.0,
     "project_count":1,
     "solar":290.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MI",
-    "county":"Osceola",
-    "total_mw":50.0,
-    "project_count":1,
-    "solar":50.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -4032,10 +3912,10 @@
   {
     "state":"MI",
     "county":"Saginaw",
-    "total_mw":1141.0,
-    "project_count":7,
-    "solar":875.0,
-    "storage":120.0,
+    "total_mw":901.0,
+    "project_count":5,
+    "solar":755.0,
+    "storage":0.0,
     "wind":146.0,
     "gas":0.0
   },
@@ -4082,20 +3962,20 @@
   {
     "state":"MI",
     "county":"Van Buren",
-    "total_mw":1385.0,
-    "project_count":4,
+    "total_mw":1185.0,
+    "project_count":3,
     "solar":200.0,
-    "storage":450.0,
+    "storage":250.0,
     "wind":0.0,
     "gas":0.0
   },
   {
     "state":"MI",
     "county":"Washtenaw",
-    "total_mw":2139.0,
-    "project_count":6,
+    "total_mw":1989.0,
+    "project_count":5,
     "solar":325.0,
-    "storage":400.0,
+    "storage":250.0,
     "wind":0.0,
     "gas":1414.0
   },
@@ -4112,10 +3992,10 @@
   {
     "state":"MI",
     "county":"Wayne",
-    "total_mw":950.0,
-    "project_count":4,
+    "total_mw":750.0,
+    "project_count":3,
     "solar":0.0,
-    "storage":950.0,
+    "storage":750.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4232,10 +4112,10 @@
   {
     "state":"MN",
     "county":"Dakota",
-    "total_mw":588.0,
-    "project_count":5,
+    "total_mw":488.0,
+    "project_count":4,
     "solar":150.0,
-    "storage":435.0,
+    "storage":335.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4412,11 +4292,11 @@
   {
     "state":"MN",
     "county":"Murray",
-    "total_mw":730.0,
-    "project_count":4,
+    "total_mw":500.0,
+    "project_count":3,
     "solar":100.0,
     "storage":0.0,
-    "wind":630.0,
+    "wind":400.0,
     "gas":0.0
   },
   {
@@ -4522,10 +4402,10 @@
   {
     "state":"MN",
     "county":"Wabasha",
-    "total_mw":500.0,
-    "project_count":3,
+    "total_mw":300.0,
+    "project_count":2,
     "solar":50.0,
-    "storage":450.0,
+    "storage":250.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4601,16 +4481,6 @@
   },
   {
     "state":"MO",
-    "county":"Cape Girardeau",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MO",
     "county":"Cass",
     "total_mw":280.0,
     "project_count":1,
@@ -4662,9 +4532,9 @@
   {
     "state":"MO",
     "county":"Daviess",
-    "total_mw":400.0,
-    "project_count":2,
-    "solar":200.0,
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":0.0,
     "storage":200.0,
     "wind":0.0,
     "gas":0.0
@@ -5071,16 +4941,6 @@
   },
   {
     "state":"ND",
-    "county":"Sargent",
-    "total_mw":90.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":90.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"ND",
     "county":"South Heart",
     "total_mw":300.0,
     "project_count":2,
@@ -5250,16 +5110,6 @@
     "gas":200.0
   },
   {
-    "state":"NH",
-    "county":"Strafford",
-    "total_mw":20.0,
-    "project_count":1,
-    "solar":20.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
     "state":"NM",
     "county":"Bloomfield",
     "total_mw":60.0,
@@ -5386,56 +5236,6 @@
     "project_count":7,
     "solar":1950.0,
     "storage":44.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Albany\/Dutchess",
-    "total_mw":0.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Franklin",
-    "total_mw":150.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":150.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Onieda\/Albany",
-    "total_mw":0.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Rensselaer",
-    "total_mw":320.0,
-    "project_count":2,
-    "solar":20.0,
-    "storage":300.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"St. Lawrence-Lewis",
-    "total_mw":0.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -5846,16 +5646,6 @@
     "project_count":1,
     "solar":150.0,
     "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"RI",
-    "county":"Washington",
-    "total_mw":205.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":205.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -8020,46 +7810,6 @@
     "gas":0.0
   },
   {
-    "state":"VT",
-    "county":"Addison",
-    "total_mw":50.0,
-    "project_count":1,
-    "solar":50.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"VT",
-    "county":"Bennington",
-    "total_mw":20.0,
-    "project_count":1,
-    "solar":20.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"VT",
-    "county":"Rutland",
-    "total_mw":20.0,
-    "project_count":1,
-    "solar":20.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"WI",
-    "county":"Adams",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":200.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
     "state":"WI",
     "county":"Barron",
     "total_mw":215.0,
@@ -8192,9 +7942,9 @@
   {
     "state":"WI",
     "county":"Kenosha",
-    "total_mw":1869.0,
-    "project_count":6,
-    "solar":50.0,
+    "total_mw":1819.0,
+    "project_count":5,
+    "solar":0.0,
     "storage":350.0,
     "wind":0.0,
     "gas":1469.0
@@ -8251,16 +8001,6 @@
   },
   {
     "state":"WI",
-    "county":"Sawyer",
-    "total_mw":243.6,
-    "project_count":1,
-    "solar":243.6,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"WI",
     "county":"Sheboygan",
     "total_mw":100.0,
     "project_count":1,
@@ -8282,9 +8022,9 @@
   {
     "state":"WI",
     "county":"Walworth",
-    "total_mw":1374.0,
-    "project_count":3,
-    "solar":100.0,
+    "total_mw":1274.0,
+    "project_count":2,
+    "solar":0.0,
     "storage":0.0,
     "wind":0.0,
     "gas":1274.0
