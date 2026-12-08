@@ -231,6 +231,16 @@
   },
   {
     "state":"",
+    "county":"Dickinson",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Dubois",
     "total_mw":0.0,
     "project_count":1,
@@ -263,7 +273,7 @@
     "state":"",
     "county":"Edgar",
     "total_mw":0.0,
-    "project_count":2,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -294,6 +304,26 @@
     "county":"Ford",
     "total_mw":550.0,
     "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Fulton",
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":200.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Gibson",
+    "total_mw":0.0,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -381,9 +411,19 @@
   },
   {
     "state":"",
+    "county":"Humphreys",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Huron",
     "total_mw":350.0,
-    "project_count":5,
+    "project_count":4,
     "solar":0.0,
     "storage":0.0,
     "wind":350.0,
@@ -721,6 +761,16 @@
   },
   {
     "state":"",
+    "county":"McLean",
+    "total_mw":0.0,
+    "project_count":3,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Meeker",
     "total_mw":500.0,
     "project_count":1,
@@ -973,7 +1023,7 @@
     "state":"",
     "county":"Polk",
     "total_mw":0.0,
-    "project_count":2,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1004,6 +1054,16 @@
     "county":"Pulaski",
     "total_mw":0.0,
     "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Ralls",
+    "total_mw":0.0,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1171,6 +1231,16 @@
   },
   {
     "state":"",
+    "county":"St. James",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Stark",
     "total_mw":0.0,
     "project_count":1,
@@ -1194,6 +1264,16 @@
     "county":"Story",
     "total_mw":450.0,
     "project_count":4,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Stutsman",
+    "total_mw":0.0,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -2522,10 +2602,10 @@
   {
     "state":"IL",
     "county":"Fulton",
-    "total_mw":1370.6,
-    "project_count":3,
+    "total_mw":1170.6,
+    "project_count":2,
     "solar":820.6,
-    "storage":200.0,
+    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -2662,11 +2742,11 @@
   {
     "state":"IL",
     "county":"McLean",
-    "total_mw":1188.0,
-    "project_count":5,
+    "total_mw":748.0,
+    "project_count":3,
     "solar":0.0,
     "storage":250.0,
-    "wind":938.0,
+    "wind":498.0,
     "gas":0.0
   },
   {
@@ -3532,10 +3612,10 @@
   {
     "state":"LA",
     "county":"St. James",
-    "total_mw":335.0,
-    "project_count":2,
+    "total_mw":135.0,
+    "project_count":1,
     "solar":0.0,
-    "storage":335.0,
+    "storage":135.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -3852,9 +3932,9 @@
   {
     "state":"MI",
     "county":"Dickinson",
-    "total_mw":125.49,
-    "project_count":3,
-    "solar":125.49,
+    "total_mw":47.99,
+    "project_count":2,
+    "solar":47.99,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -4541,16 +4621,6 @@
   },
   {
     "state":"MN",
-    "county":"Polk",
-    "total_mw":150.0,
-    "project_count":1,
-    "solar":150.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MN",
     "county":"Redwood",
     "total_mw":1326.47,
     "project_count":5,
@@ -4871,16 +4941,6 @@
   },
   {
     "state":"MO",
-    "county":"Ralls",
-    "total_mw":175.0,
-    "project_count":1,
-    "solar":175.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MO",
     "county":"Sarcoxie",
     "total_mw":150.0,
     "project_count":1,
@@ -4966,16 +5026,6 @@
     "project_count":1,
     "solar":0.0,
     "storage":100.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"MS",
-    "county":"Humphreys",
-    "total_mw":75.0,
-    "project_count":1,
-    "solar":75.0,
-    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
