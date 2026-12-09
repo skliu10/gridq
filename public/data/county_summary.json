@@ -2,8 +2,8 @@
   {
     "state":"",
     "county":"",
-    "total_mw":94537.67,
-    "project_count":340,
+    "total_mw":96487.67,
+    "project_count":342,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -333,7 +333,7 @@
     "state":"",
     "county":"Goodhue",
     "total_mw":215.0,
-    "project_count":2,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -391,6 +391,16 @@
   },
   {
     "state":"",
+    "county":"Henry",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Hinds",
     "total_mw":0.0,
     "project_count":1,
@@ -423,7 +433,7 @@
     "state":"",
     "county":"Huron",
     "total_mw":350.0,
-    "project_count":4,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":350.0,
@@ -723,7 +733,7 @@
     "state":"",
     "county":"Marion",
     "total_mw":200.0,
-    "project_count":2,
+    "project_count":3,
     "solar":0.0,
     "storage":200.0,
     "wind":0.0,
@@ -763,7 +773,7 @@
     "state":"",
     "county":"McLean",
     "total_mw":0.0,
-    "project_count":3,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -833,7 +843,7 @@
     "state":"",
     "county":"Montgomery",
     "total_mw":100.0,
-    "project_count":2,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1792,9 +1802,9 @@
   {
     "state":"CA",
     "county":"LOS ANGELES",
-    "total_mw":6886.0,
-    "project_count":20,
-    "solar":2270.0,
+    "total_mw":6736.0,
+    "project_count":19,
+    "solar":2120.0,
     "storage":4150.0,
     "wind":0.0,
     "gas":0.0
@@ -2061,10 +2071,20 @@
   },
   {
     "state":"CO",
+    "county":"Montezuma County",
+    "total_mw":100.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"CO",
     "county":"Weld County",
-    "total_mw":286.01,
+    "total_mw":283.0,
     "project_count":2,
-    "solar":286.01,
+    "solar":283.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -3016,16 +3036,6 @@
     "project_count":2,
     "solar":200.0,
     "storage":200.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"IN",
-    "county":"Henry",
-    "total_mw":150.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":150.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4422,9 +4432,9 @@
   {
     "state":"MN",
     "county":"Goodhue",
-    "total_mw":900.0,
-    "project_count":4,
-    "solar":450.0,
+    "total_mw":600.0,
+    "project_count":3,
+    "solar":150.0,
     "storage":330.0,
     "wind":120.0,
     "gas":0.0
@@ -4918,16 +4928,6 @@
     "storage":0.0,
     "wind":0.0,
     "gas":1004.9
-  },
-  {
-    "state":"MO",
-    "county":"Montgomery",
-    "total_mw":100.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":100.0,
-    "wind":0.0,
-    "gas":0.0
   },
   {
     "state":"MO",
