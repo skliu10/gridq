@@ -173,7 +173,7 @@
     "state":"",
     "county":"Columbia",
     "total_mw":0.0,
-    "project_count":2,
+    "project_count":4,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -773,7 +773,7 @@
     "state":"",
     "county":"McLean",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":3,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1273,7 +1273,7 @@
     "state":"",
     "county":"Story",
     "total_mw":450.0,
-    "project_count":4,
+    "project_count":5,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1315,6 +1315,16 @@
     "total_mw":0.0,
     "project_count":1,
     "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
+    "county":"Tuscola",
+    "total_mw":160.0,
+    "project_count":1,
+    "solar":160.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -1835,8 +1845,8 @@
     "total_mw":2370.0,
     "project_count":3,
     "solar":0.0,
-    "storage":870.0,
-    "wind":1500.0,
+    "storage":2370.0,
+    "wind":0.0,
     "gas":0.0
   },
   {
@@ -2362,9 +2372,9 @@
   {
     "state":"IA",
     "county":"Story",
-    "total_mw":550.0,
-    "project_count":3,
-    "solar":400.0,
+    "total_mw":350.0,
+    "project_count":2,
+    "solar":200.0,
     "storage":150.0,
     "wind":0.0,
     "gas":0.0
@@ -4242,9 +4252,9 @@
   {
     "state":"MI",
     "county":"Tuscola",
-    "total_mw":932.1,
-    "project_count":6,
-    "solar":340.0,
+    "total_mw":772.1,
+    "project_count":5,
+    "solar":180.0,
     "storage":450.0,
     "wind":41.8,
     "gas":0.0
@@ -8182,10 +8192,10 @@
   {
     "state":"WI",
     "county":"Columbia",
-    "total_mw":719.2,
-    "project_count":4,
+    "total_mw":299.0,
+    "project_count":2,
     "solar":299.0,
-    "storage":420.2,
+    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
