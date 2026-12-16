@@ -11,13 +11,8 @@
   },
   {
     "iso":"MISO",
-    "total_mw":215271.57,
+    "total_mw":208797.87,
     "project_count":1045
-  },
-  {
-    "iso":"NYISO",
-    "total_mw":31248.1,
-    "project_count":195
   },
   {
     "iso":"SPP",
