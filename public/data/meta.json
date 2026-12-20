@@ -1,8 +1,8 @@
 {
-  "queue_fetched_at": "2026-12-19T11:36:51.895550+00:00",
-  "queue_project_count": 16422,
+  "queue_fetched_at": "2026-12-20T11:44:29.638977+00:00",
+  "queue_project_count": 13209,
   "geocoded_count": 13139,
-  "geocoded_pct": 80,
+  "geocoded_pct": 99,
   "pipeline_results": {
     "iso_fetch": true,
     "geocode": true,
