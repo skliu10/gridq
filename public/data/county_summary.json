@@ -31,6 +31,16 @@
   },
   {
     "state":"",
+    "county":"Alcona",
+    "total_mw":0.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"",
     "county":"Arkansas",
     "total_mw":0.0,
     "project_count":1,
@@ -3021,16 +3031,6 @@
   },
   {
     "state":"IN",
-    "county":"Greene",
-    "total_mw":150.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":150.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"IN",
     "county":"Jackson",
     "total_mw":200.0,
     "project_count":1,
@@ -3762,9 +3762,9 @@
   {
     "state":"MI",
     "county":"Alcona",
-    "total_mw":236.9,
-    "project_count":2,
-    "solar":236.9,
+    "total_mw":116.9,
+    "project_count":1,
+    "solar":116.9,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
