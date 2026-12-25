@@ -1831,6 +1831,16 @@
   },
   {
     "state":"AR",
+    "county":"Craighead",
+    "total_mw":150.0,
+    "project_count":1,
+    "solar":150.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"AR",
     "county":"Crittenden",
     "total_mw":180.0,
     "project_count":1,
@@ -1848,6 +1858,16 @@
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
+  },
+  {
+    "state":"AR",
+    "county":"Franklin",
+    "total_mw":102.2,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":102.2
   },
   {
     "state":"AR",
@@ -1938,6 +1958,16 @@
     "storage":100.0,
     "wind":0.0,
     "gas":770.0
+  },
+  {
+    "state":"AR",
+    "county":"Yell County",
+    "total_mw":150.0,
+    "project_count":1,
+    "solar":150.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
   },
   {
     "state":"AZ",
@@ -2320,6 +2350,56 @@
     "gas":0.0
   },
   {
+    "state":"CO",
+    "county":"El Paso",
+    "total_mw":612.0,
+    "project_count":3,
+    "solar":100.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":412.0
+  },
+  {
+    "state":"CO",
+    "county":"Lincoln",
+    "total_mw":500.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"CO",
+    "county":"Loveland",
+    "total_mw":130.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":130.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"CO",
+    "county":"Montezuma County",
+    "total_mw":100.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"CO",
+    "county":"Weld County",
+    "total_mw":283.0,
+    "project_count":2,
+    "solar":283.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
     "state":"CT",
     "county":"Hartford",
     "total_mw":281.128,
@@ -2368,6 +2448,16 @@
     "storage":0.0,
     "wind":0.0,
     "gas":263.0
+  },
+  {
+    "state":"IA",
+    "county":"Alta",
+    "total_mw":4.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":4.0
   },
   {
     "state":"IA",
@@ -3080,6 +3170,256 @@
     "gas":0.0
   },
   {
+    "state":"KS",
+    "county":"Aurora",
+    "total_mw":300.0,
+    "project_count":1,
+    "solar":300.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Burbon",
+    "total_mw":130.0,
+    "project_count":1,
+    "solar":130.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Butler",
+    "total_mw":225.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":225.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Cimmaron",
+    "total_mw":165.6,
+    "project_count":1,
+    "solar":0.0,
+    "storage":165.6,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Cloud",
+    "total_mw":380.0,
+    "project_count":1,
+    "solar":380.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Crawford",
+    "total_mw":199.8,
+    "project_count":1,
+    "solar":199.8,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Edwards",
+    "total_mw":145.0,
+    "project_count":1,
+    "solar":145.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Elk ",
+    "total_mw":400.0,
+    "project_count":1,
+    "solar":400.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Ellis",
+    "total_mw":175.0,
+    "project_count":1,
+    "solar":175.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Franklin",
+    "total_mw":70.0,
+    "project_count":2,
+    "solar":70.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Garden City",
+    "total_mw":1000.0,
+    "project_count":2,
+    "solar":400.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":600.0
+  },
+  {
+    "state":"KS",
+    "county":"Garden Plain",
+    "total_mw":100.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Kansas City",
+    "total_mw":320.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":170.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Labette",
+    "total_mw":910.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":910.0
+  },
+  {
+    "state":"KS",
+    "county":"Lavenworth ",
+    "total_mw":300.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":300.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Leavenworth",
+    "total_mw":300.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Oxford",
+    "total_mw":300.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":300.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Pottawatomie",
+    "total_mw":721.2,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":721.2
+  },
+  {
+    "state":"KS",
+    "county":"Savonburg",
+    "total_mw":204.3,
+    "project_count":1,
+    "solar":0.0,
+    "storage":204.3,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Sedgwick",
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":200.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Shawnee",
+    "total_mw":270.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":270.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"St. John",
+    "total_mw":150.0,
+    "project_count":1,
+    "solar":150.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Stafford",
+    "total_mw":155.0,
+    "project_count":1,
+    "solar":155.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Wright",
+    "total_mw":252.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":252.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"KS",
+    "county":"Wyandotte",
+    "total_mw":398.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":398.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
     "state":"KY",
     "county":"Webster",
     "total_mw":75.0,
@@ -3106,6 +3446,26 @@
     "project_count":2,
     "solar":140.0,
     "storage":200.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"LA",
+    "county":"Bossier Parish",
+    "total_mw":1549.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":199.0,
+    "wind":0.0,
+    "gas":1350.0
+  },
+  {
+    "state":"LA",
+    "county":"Caddo Parish",
+    "total_mw":55.0,
+    "project_count":1,
+    "solar":55.0,
+    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4061,11 +4421,81 @@
   },
   {
     "state":"MO",
+    "county":"Appleton City",
+    "total_mw":20.0,
+    "project_count":1,
+    "solar":20.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
     "county":"Bollinger",
     "total_mw":150.0,
     "project_count":1,
     "solar":0.0,
     "storage":150.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Buchan",
+    "total_mw":199.8,
+    "project_count":1,
+    "solar":0.0,
+    "storage":199.8,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Cass",
+    "total_mw":280.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":280.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Chariton County",
+    "total_mw":20.0,
+    "project_count":1,
+    "solar":20.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Clay",
+    "total_mw":250.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":250.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Clay ",
+    "total_mw":100.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Cooper",
+    "total_mw":120.0,
+    "project_count":1,
+    "solar":120.0,
+    "storage":0.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4081,6 +4511,16 @@
   },
   {
     "state":"MO",
+    "county":"Greene",
+    "total_mw":344.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":199.0,
+    "wind":0.0,
+    "gas":145.0
+  },
+  {
+    "state":"MO",
     "county":"Grundy",
     "total_mw":200.0,
     "project_count":1,
@@ -4088,6 +4528,36 @@
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Jackson",
+    "total_mw":399.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":399.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Jasper",
+    "total_mw":100.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Joplin",
+    "total_mw":250.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":250.0
   },
   {
     "state":"MO",
@@ -4111,11 +4581,41 @@
   },
   {
     "state":"MO",
+    "county":"Maryville ",
+    "total_mw":901.2,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":901.2
+  },
+  {
+    "state":"MO",
+    "county":"Missouri ",
+    "total_mw":1004.9,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":1004.9
+  },
+  {
+    "state":"MO",
     "county":"New Madrid",
     "total_mw":200.0,
     "project_count":1,
     "solar":0.0,
     "storage":200.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Sarcoxie",
+    "total_mw":150.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":150.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4155,6 +4655,26 @@
     "total_mw":300.0,
     "project_count":1,
     "solar":300.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Vernon",
+    "total_mw":175.0,
+    "project_count":1,
+    "solar":175.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"MO",
+    "county":"Vernon County",
+    "total_mw":20.0,
+    "project_count":1,
+    "solar":20.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -4281,6 +4801,26 @@
   },
   {
     "state":"ND",
+    "county":"Mercer",
+    "total_mw":212.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":212.0,
+    "gas":0.0
+  },
+  {
+    "state":"ND",
+    "county":"Minot",
+    "total_mw":120.86,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":120.86,
+    "gas":0.0
+  },
+  {
+    "state":"ND",
     "county":"Richland",
     "total_mw":172.0,
     "project_count":1,
@@ -4288,6 +4828,26 @@
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
+  },
+  {
+    "state":"ND",
+    "county":"South Heart",
+    "total_mw":300.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":300.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"ND",
+    "county":"Stanton",
+    "total_mw":1500.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":1500.0
   },
   {
     "state":"ND",
@@ -4300,11 +4860,241 @@
     "gas":0.0
   },
   {
-    "state":"NH",
-    "county":"Strafford",
-    "total_mw":20.0,
+    "state":"ND",
+    "county":"Ward",
+    "total_mw":200.0,
     "project_count":1,
-    "solar":20.0,
+    "solar":0.0,
+    "storage":200.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"ND",
+    "county":"Williams",
+    "total_mw":1690.0,
+    "project_count":3,
+    "solar":0.0,
+    "storage":200.0,
+    "wind":0.0,
+    "gas":1490.0
+  },
+  {
+    "state":"NE",
+    "county":"Banner County",
+    "total_mw":130.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":130.0,
+    "gas":0.0
+  },
+  {
+    "state":"NE",
+    "county":"Blair",
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":200.0
+  },
+  {
+    "state":"NE",
+    "county":"Burt",
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":200.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NE",
+    "county":"Cass",
+    "total_mw":966.0,
+    "project_count":3,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":966.0
+  },
+  {
+    "state":"NE",
+    "county":"Dodge",
+    "total_mw":150.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":150.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NE",
+    "county":"Douglas",
+    "total_mw":250.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":250.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NE",
+    "county":"Gage",
+    "total_mw":753.0,
+    "project_count":4,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":753.0
+  },
+  {
+    "state":"NE",
+    "county":"Lancaster",
+    "total_mw":992.0,
+    "project_count":3,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":992.0
+  },
+  {
+    "state":"NE",
+    "county":"Lancaster County",
+    "total_mw":40.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":40.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NE",
+    "county":"Meadow Grove",
+    "total_mw":170.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":170.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NE",
+    "county":"Omaha",
+    "total_mw":100.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":100.0
+  },
+  {
+    "state":"NE",
+    "county":"Plattsmouth",
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":200.0
+  },
+  {
+    "state":"NM",
+    "county":"Bloomfield",
+    "total_mw":60.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":60.0
+  },
+  {
+    "state":"NM",
+    "county":"Chaves",
+    "total_mw":300.0,
+    "project_count":2,
+    "solar":225.0,
+    "storage":75.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NM",
+    "county":"Eddy",
+    "total_mw":115.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":115.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NM",
+    "county":"Hobbs",
+    "total_mw":159.5,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":159.5
+  },
+  {
+    "state":"NM",
+    "county":"Lea",
+    "total_mw":545.0,
+    "project_count":3,
+    "solar":545.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NM",
+    "county":"Lovington",
+    "total_mw":400.0,
+    "project_count":1,
+    "solar":400.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NM",
+    "county":"Portales",
+    "total_mw":256.0,
+    "project_count":1,
+    "solar":256.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NM",
+    "county":"Roosevelt",
+    "total_mw":1950.0,
+    "project_count":5,
+    "solar":1300.0,
+    "storage":0.0,
+    "wind":650.0,
+    "gas":0.0
+  },
+  {
+    "state":"NM",
+    "county":"Roswell",
+    "total_mw":450.0,
+    "project_count":3,
+    "solar":350.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"NM",
+    "county":"San Juan County",
+    "total_mw":300.0,
+    "project_count":1,
+    "solar":300.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -4341,16 +5131,6 @@
   },
   {
     "state":"NY",
-    "county":"Albany",
-    "total_mw":120.0,
-    "project_count":2,
-    "solar":0.0,
-    "storage":120.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
     "county":"Albany\/Dutchess",
     "total_mw":0.0,
     "project_count":1,
@@ -4361,341 +5141,11 @@
   },
   {
     "state":"NY",
-    "county":"Allegany",
-    "total_mw":193.5,
-    "project_count":2,
-    "solar":93.5,
-    "storage":100.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Bronx",
-    "total_mw":630.0,
-    "project_count":4,
-    "solar":0.0,
-    "storage":630.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Broome",
+    "county":"Franklin",
     "total_mw":150.0,
     "project_count":1,
     "solar":0.0,
     "storage":150.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Cattaraugus",
-    "total_mw":339.1,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":339.1,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Cayuga",
-    "total_mw":335.0,
-    "project_count":4,
-    "solar":238.0,
-    "storage":0.0,
-    "wind":97.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Chautauqua",
-    "total_mw":711.0,
-    "project_count":5,
-    "solar":90.0,
-    "storage":250.0,
-    "wind":101.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Clinton",
-    "total_mw":370.0,
-    "project_count":2,
-    "solar":0.0,
-    "storage":370.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Columbia",
-    "total_mw":310.0,
-    "project_count":2,
-    "solar":60.0,
-    "storage":250.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Cortland",
-    "total_mw":90.0,
-    "project_count":1,
-    "solar":90.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Delaware",
-    "total_mw":334.9,
-    "project_count":2,
-    "solar":0.0,
-    "storage":135.0,
-    "wind":199.9,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Dutchess",
-    "total_mw":754.0,
-    "project_count":4,
-    "solar":0.0,
-    "storage":754.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Erie",
-    "total_mw":20.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":20.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Essex",
-    "total_mw":20.0,
-    "project_count":1,
-    "solar":20.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Franklin",
-    "total_mw":850.0,
-    "project_count":5,
-    "solar":550.0,
-    "storage":300.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Franklin and Clinton",
-    "total_mw":380.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":380.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Genesee",
-    "total_mw":756.0,
-    "project_count":3,
-    "solar":630.0,
-    "storage":0.0,
-    "wind":126.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Greene",
-    "total_mw":130.0,
-    "project_count":3,
-    "solar":130.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Herkimer",
-    "total_mw":450.0,
-    "project_count":6,
-    "solar":265.0,
-    "storage":0.0,
-    "wind":185.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Jefferson",
-    "total_mw":729.0,
-    "project_count":9,
-    "solar":509.0,
-    "storage":220.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Kings",
-    "total_mw":1565.8,
-    "project_count":5,
-    "solar":0.0,
-    "storage":749.8,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Kings County, Brooklyn",
-    "total_mw":514.8,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":514.8
-  },
-  {
-    "state":"NY",
-    "county":"Lewis",
-    "total_mw":125.0,
-    "project_count":1,
-    "solar":125.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Livingston",
-    "total_mw":347.5,
-    "project_count":4,
-    "solar":347.5,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Lowville",
-    "total_mw":300.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":300.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Madison",
-    "total_mw":241.8,
-    "project_count":3,
-    "solar":140.0,
-    "storage":0.0,
-    "wind":101.8,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Monroe",
-    "total_mw":500.0,
-    "project_count":2,
-    "solar":0.0,
-    "storage":500.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Montgomery",
-    "total_mw":800.0,
-    "project_count":6,
-    "solar":150.0,
-    "storage":300.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Nassau",
-    "total_mw":1128.2,
-    "project_count":2,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":1128.2
-  },
-  {
-    "state":"NY",
-    "county":"Nassau, Queens, Bronx, Westchester",
-    "total_mw":0.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Nassu",
-    "total_mw":1321.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"New York",
-    "total_mw":0.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"New York County",
-    "total_mw":0.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Niagara",
-    "total_mw":505.0,
-    "project_count":4,
-    "solar":225.0,
-    "storage":280.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Oneida",
-    "total_mw":219.9,
-    "project_count":2,
-    "solar":20.0,
-    "storage":199.9,
     "wind":0.0,
     "gas":0.0
   },
@@ -4711,151 +5161,11 @@
   },
   {
     "state":"NY",
-    "county":"Onondaga",
-    "total_mw":712.0,
-    "project_count":4,
-    "solar":0.0,
-    "storage":550.0,
-    "wind":162.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Orange",
-    "total_mw":820.0,
-    "project_count":5,
-    "solar":20.0,
-    "storage":800.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Orange County",
-    "total_mw":564.0,
-    "project_count":3,
-    "solar":0.0,
-    "storage":564.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Orleans",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":200.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Oswego",
-    "total_mw":344.9,
-    "project_count":4,
-    "solar":24.9,
-    "storage":300.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Queens",
-    "total_mw":616.2,
-    "project_count":7,
-    "solar":0.0,
-    "storage":616.2,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
     "county":"Rensselaer",
-    "total_mw":640.0,
-    "project_count":4,
-    "solar":40.0,
-    "storage":600.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Richmond",
-    "total_mw":133.0,
-    "project_count":4,
-    "solar":0.0,
-    "storage":133.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Schoharie",
-    "total_mw":220.0,
+    "total_mw":320.0,
     "project_count":2,
     "solar":20.0,
-    "storage":200.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Schuyler",
-    "total_mw":150.0,
-    "project_count":3,
-    "solar":50.0,
-    "storage":0.0,
-    "wind":100.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Seneca",
-    "total_mw":169.8,
-    "project_count":2,
-    "solar":169.8,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Seneca, Ontario",
-    "total_mw":120.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":120.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"St-Lawrence",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":200.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"St. Lawrence",
-    "total_mw":432.1,
-    "project_count":3,
-    "solar":192.1,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"St. Lawrence County",
-    "total_mw":127.3,
-    "project_count":1,
-    "solar":0.0,
-    "storage":127.3,
+    "storage":300.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4870,174 +5180,414 @@
     "gas":0.0
   },
   {
-    "state":"NY",
-    "county":"Steuben",
-    "total_mw":683.7,
-    "project_count":5,
-    "solar":116.0,
-    "storage":0.0,
-    "wind":437.7,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Steuben County",
-    "total_mw":245.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":245.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Suffolk",
-    "total_mw":2993.1,
-    "project_count":21,
-    "solar":36.0,
-    "storage":1576.9,
-    "wind":0.0,
-    "gas":456.2
-  },
-  {
-    "state":"NY",
-    "county":"Suffolk County",
-    "total_mw":2110.0,
-    "project_count":2,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Sullivan",
-    "total_mw":499.9,
-    "project_count":3,
-    "solar":0.0,
-    "storage":199.9,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Tioga",
-    "total_mw":20.0,
-    "project_count":1,
-    "solar":20.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Tompkins",
-    "total_mw":260.0,
-    "project_count":3,
-    "solar":220.0,
-    "storage":40.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Ulster",
-    "total_mw":914.0,
-    "project_count":8,
-    "solar":0.0,
-    "storage":914.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Washington",
-    "total_mw":140.0,
-    "project_count":3,
-    "solar":140.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Westmoreland",
-    "total_mw":20.0,
-    "project_count":1,
-    "solar":20.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Wyoming",
-    "total_mw":649.0,
-    "project_count":3,
-    "solar":0.0,
-    "storage":300.0,
-    "wind":349.0,
-    "gas":0.0
-  },
-  {
-    "state":"NY",
-    "county":"Wyoming\/Livingston",
-    "total_mw":0.0,
+    "state":"OK",
+    "county":"Anadarko",
+    "total_mw":690.0,
     "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
+    "gas":690.0
+  },
+  {
+    "state":"OK",
+    "county":"Balko",
+    "total_mw":563.13,
+    "project_count":3,
+    "solar":0.0,
+    "storage":563.13,
+    "wind":0.0,
     "gas":0.0
   },
   {
-    "state":"NY",
-    "county":"queens",
+    "state":"OK",
+    "county":"Beckham",
     "total_mw":200.0,
     "project_count":1,
+    "solar":200.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Bryan",
+    "total_mw":100.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Canadian",
+    "total_mw":800.0,
+    "project_count":3,
     "solar":0.0,
     "storage":200.0,
     "wind":0.0,
     "gas":0.0
   },
   {
-    "state":"PA",
-    "county":"Clearfield",
-    "total_mw":651.6,
+    "state":"OK",
+    "county":"Choctaw",
+    "total_mw":456.8,
     "project_count":2,
-    "solar":651.6,
+    "solar":100.0,
     "storage":0.0,
     "wind":0.0,
-    "gas":0.0
+    "gas":356.8
   },
   {
-    "state":"PA",
-    "county":"McKean",
-    "total_mw":650.0,
-    "project_count":2,
+    "state":"OK",
+    "county":"Cluster",
+    "total_mw":180.0,
+    "project_count":1,
     "solar":0.0,
-    "storage":0.0,
+    "storage":180.0,
     "wind":0.0,
     "gas":0.0
   },
   {
-    "state":"PA",
-    "county":"TIOGA",
-    "total_mw":641.0,
+    "state":"OK",
+    "county":"Creek",
+    "total_mw":1400.0,
     "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
-    "gas":641.0
+    "gas":1400.0
   },
   {
-    "state":"PA",
-    "county":"Tioga County",
+    "state":"OK",
+    "county":"Custer\/Wasita",
+    "total_mw":120.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":120.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Fort Cobb",
+    "total_mw":175.0,
+    "project_count":1,
+    "solar":175.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Fort Gibson",
+    "total_mw":400.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":400.0
+  },
+  {
+    "state":"OK",
+    "county":"Grady",
+    "total_mw":320.0,
+    "project_count":2,
+    "solar":320.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Hughes",
+    "total_mw":180.0,
+    "project_count":1,
+    "solar":180.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Johnston ",
     "total_mw":350.0,
     "project_count":1,
+    "solar":350.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Kay",
+    "total_mw":103.0,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
-    "gas":350.0
+    "gas":103.0
+  },
+  {
+    "state":"OK",
+    "county":"Konawa",
+    "total_mw":523.0,
+    "project_count":3,
+    "solar":160.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":363.0
+  },
+  {
+    "state":"OK",
+    "county":"La Flore",
+    "total_mw":136.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":136.0
+  },
+  {
+    "state":"OK",
+    "county":"LeFlore",
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":200.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Lincoln",
+    "total_mw":280.0,
+    "project_count":2,
+    "solar":80.0,
+    "storage":0.0,
+    "wind":200.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Mayes",
+    "total_mw":500.0,
+    "project_count":1,
+    "solar":500.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"McClain",
+    "total_mw":496.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":496.0
+  },
+  {
+    "state":"OK",
+    "county":"McIntosh",
+    "total_mw":334.0,
+    "project_count":2,
+    "solar":334.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Mill Creek",
+    "total_mw":258.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":258.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Murray ",
+    "total_mw":160.0,
+    "project_count":1,
+    "solar":160.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Muskogee",
+    "total_mw":390.0,
+    "project_count":1,
+    "solar":390.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Newcastle",
+    "total_mw":125.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":125.0
+  },
+  {
+    "state":"OK",
+    "county":"Noble",
+    "total_mw":120.0,
+    "project_count":1,
+    "solar":120.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Nowata",
+    "total_mw":150.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":150.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Oakwood",
+    "total_mw":209.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":209.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Okfuskee",
+    "total_mw":241.4,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":241.4,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Oklahoma ",
+    "total_mw":1591.0,
+    "project_count":5,
+    "solar":0.0,
+    "storage":299.0,
+    "wind":0.0,
+    "gas":992.0
+  },
+  {
+    "state":"OK",
+    "county":"Oologah",
+    "total_mw":100.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":100.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Payne",
+    "total_mw":250.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":250.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Pittsburgh",
+    "total_mw":1045.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":1045.0
+  },
+  {
+    "state":"OK",
+    "county":"Red Rock",
+    "total_mw":228.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":228.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Seminole",
+    "total_mw":493.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":493.0
+  },
+  {
+    "state":"OK",
+    "county":"Sequoyah",
+    "total_mw":170.0,
+    "project_count":1,
+    "solar":170.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Sperry",
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":200.0
+  },
+  {
+    "state":"OK",
+    "county":"Tulsa",
+    "total_mw":549.0,
+    "project_count":3,
+    "solar":0.0,
+    "storage":449.0,
+    "wind":0.0,
+    "gas":100.0
+  },
+  {
+    "state":"OK",
+    "county":"Wagoner",
+    "total_mw":199.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":199.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"OK",
+    "county":"Washington",
+    "total_mw":150.0,
+    "project_count":1,
+    "solar":150.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
   },
   {
     "state":"RI",
@@ -5055,6 +5605,16 @@
     "total_mw":980.0,
     "project_count":2,
     "solar":980.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"SD",
+    "county":"Brown",
+    "total_mw":270.0,
+    "project_count":1,
+    "solar":270.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -5120,11 +5680,191 @@
     "gas":0.0
   },
   {
+    "state":"SD",
+    "county":"Plankinton",
+    "total_mw":162.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":162.0,
+    "gas":0.0
+  },
+  {
     "state":"TX",
     "county":"",
     "total_mw":1166.0,
     "project_count":2,
     "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Amarillo",
+    "total_mw":140.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":140.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Andrews",
+    "total_mw":350.0,
+    "project_count":1,
+    "solar":350.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Bailey",
+    "total_mw":400.5,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":400.5,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Bowie",
+    "total_mw":250.0,
+    "project_count":2,
+    "solar":250.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Cass",
+    "total_mw":75.0,
+    "project_count":1,
+    "solar":75.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Castro",
+    "total_mw":300.0,
+    "project_count":1,
+    "solar":300.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Cottle",
+    "total_mw":250.0,
+    "project_count":1,
+    "solar":250.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Dallam",
+    "total_mw":500.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":500.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Denver City",
+    "total_mw":250.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":250.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Dimmit",
+    "total_mw":300.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":300.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Earth",
+    "total_mw":232.5,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":232.5
+  },
+  {
+    "state":"TX",
+    "county":"Floyd",
+    "total_mw":500.0,
+    "project_count":2,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":500.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Gruver",
+    "total_mw":208.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":208.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Hale Center",
+    "total_mw":500.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":500.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Harrison",
+    "total_mw":2084.0,
+    "project_count":4,
+    "solar":0.0,
+    "storage":499.0,
+    "wind":0.0,
+    "gas":1585.0
+  },
+  {
+    "state":"TX",
+    "county":"Harrison and Panola",
+    "total_mw":200.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Houston",
+    "total_mw":250.0,
+    "project_count":1,
+    "solar":250.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
@@ -5141,6 +5881,26 @@
   },
   {
     "state":"TX",
+    "county":"Levelland",
+    "total_mw":384.0,
+    "project_count":1,
+    "solar":384.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Marion",
+    "total_mw":160.0,
+    "project_count":1,
+    "solar":160.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
     "county":"Montgomery",
     "total_mw":205.8,
     "project_count":1,
@@ -5151,10 +5911,60 @@
   },
   {
     "state":"TX",
+    "county":"Morris",
+    "total_mw":300.0,
+    "project_count":1,
+    "solar":300.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Panhandle",
+    "total_mw":158.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":158.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Sabine",
+    "total_mw":142.183,
+    "project_count":1,
+    "solar":142.183,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Spearman",
+    "total_mw":457.0,
+    "project_count":1,
+    "solar":0.0,
+    "storage":457.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
     "county":"Trinity",
     "total_mw":100.0,
     "project_count":1,
     "solar":100.0,
+    "storage":0.0,
+    "wind":0.0,
+    "gas":0.0
+  },
+  {
+    "state":"TX",
+    "county":"Yoakum",
+    "total_mw":580.0,
+    "project_count":2,
+    "solar":580.0,
     "storage":0.0,
     "wind":0.0,
     "gas":0.0
