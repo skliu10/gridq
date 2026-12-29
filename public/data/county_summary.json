@@ -3,7 +3,7 @@
     "state":"",
     "county":"",
     "total_mw":98017.67,
-    "project_count":355,
+    "project_count":356,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1292,10 +1292,10 @@
   {
     "state":"",
     "county":"Pulaski",
-    "total_mw":0.0,
-    "project_count":3,
+    "total_mw":200.0,
+    "project_count":4,
     "solar":0.0,
-    "storage":0.0,
+    "storage":200.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -1363,7 +1363,7 @@
     "state":"",
     "county":"Rock Island",
     "total_mw":0.0,
-    "project_count":1,
+    "project_count":2,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
@@ -1722,7 +1722,7 @@
   {
     "state":"",
     "county":"Washington",
-    "total_mw":185.0,
+    "total_mw":0.0,
     "project_count":4,
     "solar":0.0,
     "storage":0.0,
@@ -2891,16 +2891,6 @@
   },
   {
     "state":"IL",
-    "county":"Pulaski",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":200.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"IL",
     "county":"Putnam",
     "total_mw":100.0,
     "project_count":1,
@@ -2912,10 +2902,10 @@
   {
     "state":"IL",
     "county":"Rock Island",
-    "total_mw":500.0,
-    "project_count":2,
+    "total_mw":300.0,
+    "project_count":1,
     "solar":0.0,
-    "storage":500.0,
+    "storage":300.0,
     "wind":0.0,
     "gas":0.0
   },
@@ -4112,8 +4102,8 @@
   {
     "state":"MN",
     "county":"",
-    "total_mw":258.93,
-    "project_count":2,
+    "total_mw":108.93,
+    "project_count":1,
     "solar":0.0,
     "storage":0.0,
     "wind":0.0,
