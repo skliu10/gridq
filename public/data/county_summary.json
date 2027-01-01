@@ -3311,16 +3311,6 @@
   },
   {
     "state":"KS",
-    "county":"Kansas City",
-    "total_mw":170.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":170.0,
-    "wind":0.0,
-    "gas":0.0
-  },
-  {
-    "state":"KS",
     "county":"Labette",
     "total_mw":910.0,
     "project_count":1,
@@ -4901,16 +4891,6 @@
   },
   {
     "state":"NE",
-    "county":"Blair",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":200.0
-  },
-  {
-    "state":"NE",
     "county":"Burt",
     "total_mw":200.0,
     "project_count":1,
@@ -4978,26 +4958,6 @@
     "storage":40.0,
     "wind":0.0,
     "gas":0.0
-  },
-  {
-    "state":"NE",
-    "county":"Omaha",
-    "total_mw":100.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":100.0
-  },
-  {
-    "state":"NE",
-    "county":"Plattsmouth",
-    "total_mw":200.0,
-    "project_count":1,
-    "solar":0.0,
-    "storage":0.0,
-    "wind":0.0,
-    "gas":200.0
   },
   {
     "state":"NM",
